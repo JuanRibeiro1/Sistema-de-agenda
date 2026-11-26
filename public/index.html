@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Agenda</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header><h1>Minha Agenda</h1></header>
+    <section class="painel">
+      <h2 id="formTitulo">Novo compromisso</h2>
+      <form id="formCompromisso">
+        <label>Data e horário<input id="dataHorario" type="datetime-local" required></label>
+        <label>Título<input id="titulo" type="text" maxlength="120" required placeholder="Ex.: Reunião de projeto"></label>
+        <label>Descrição<textarea id="descricao" rows="3" placeholder="Detalhes do compromisso"></textarea></label>
+        <div class="pessoas-topo"><h3>Pessoas envolvidas</h3><button type="button" class="secundario" id="adicionarPessoa">+ Adicionar pessoa</button></div>
+        <div id="listaPessoas"></div>
+        <div class="acoes"><button type="submit" id="salvar">Cadastrar compromisso</button><button type="button" class="secundario oculto" id="cancelar">Cancelar edição</button></div>
+      </form>
+    </section>
+    <section><div class="lista-topo"><h2>Compromissos cadastrados</h2><button class="secundario" id="atualizar">Atualizar lista</button></div><div id="compromissos" class="compromissos"></div></section>
+  </main>
+  <script src="app.js"></script>
+</body></html>

@@ -1,0 +1,227 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f5f5f5;
+  color: #333;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+}
+
+.container {
+  width: 92%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 28px 0 45px;
+}
+
+header {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 18px 20px;
+  margin-bottom: 18px;
+}
+
+header h1 {
+  margin: 0 0 6px;
+  color: #333;
+  font-size: 26px;
+  font-weight: 600;
+}
+
+header p {
+  margin: 0;
+  color: #777;
+}
+
+.painel,
+.compromisso {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-bottom: 18px;
+}
+
+h2 {
+  margin: 0 0 18px;
+  color: #333;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.painel label {
+  display: block;
+  margin: 14px 0;
+  font-weight: 600;
+  color: #444;
+}
+
+input,
+textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 9px 10px;
+  border: 1px solid #bbb;
+  border-radius: 3px;
+  background: #fff;
+  color: #333;
+  font: inherit;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #777;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.pessoas-topo,
+.lista-topo,
+.acoes {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.pessoas-topo h3 {
+  margin: 18px 0 10px;
+  font-size: 16px;
+  color: #444;
+}
+
+.pessoa-linha {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.pessoa-linha input {
+  margin: 0;
+}
+
+button {
+  border: 1px solid #315f8c;
+  border-radius: 3px;
+  padding: 9px 13px;
+  background: #315f8c;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #294f75;
+}
+
+button.secundario {
+  border-color: #aaa;
+  background: #eee;
+  color: #333;
+}
+
+button.secundario:hover {
+  background: #e1e1e1;
+}
+
+.pessoa-linha button {
+  border-color: #b34a45;
+  background: #b34a45;
+  padding: 8px 11px;
+}
+
+.pessoa-linha button:hover,
+.botoes .excluir:hover {
+  background: #983c38;
+}
+
+.acoes {
+  justify-content: flex-start;
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.compromisso h3 {
+  margin: 0 0 7px;
+  color: #333;
+  font-size: 18px;
+}
+
+.data {
+  margin-bottom: 12px;
+  color: #666;
+  font-size: 13px;
+}
+
+.descricao {
+  margin: 0 0 10px;
+  white-space: pre-wrap;
+  line-height: 1.45;
+}
+
+.envolvidos {
+  margin: 8px 0;
+  padding-left: 20px;
+  color: #555;
+}
+
+.botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #eee;
+}
+
+.botoes button {
+  padding: 7px 11px;
+}
+
+.botoes .editar {
+  background: #315f8c;
+}
+
+.botoes .excluir {
+  border-color: #b34a45;
+  background: #b34a45;
+}
+
+.vazio {
+  padding: 22px;
+  border: 1px solid #ddd;
+  background: #fff;
+  color: #777;
+  text-align: center;
+}
+
+.oculto {
+  display: none !important;
+}
+
+.erro {
+  color: #a33;
+}
+
+@media (max-width: 650px) {
+  .container {
+    width: 94%;
+    padding-top: 15px;
+  }
+
+  .pessoa-linha {
+    grid-template-columns: 1fr;
+  }
+
+  .lista-topo,
+  .pessoas-topo {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
